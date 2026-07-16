@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+body{
+    background-color: #72788D;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #E3D7FF;
+}
+h1{
+    color: #E3D7FF
+}
+
+h1#principal{ /*Modifica o h1 que tem o id como 'principal' */
+    text-align: center;
+    background-color: #E3D7FF;
+    color: #636B61;
+}
+
+h2{
+    color: #AFA2FF;
+}
+
+.basico{
+    color: #85ff6a;
+    font-weight: bold;
+}
+.intermediario{
+    color: #eeffa2;
+    font-weight: bold;
+}
+.avancado{
+    color: #ffa2a2;
+    font-weight: bold;
+}

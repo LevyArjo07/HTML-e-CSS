@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semânticas tags e Agrupamentos</title>
+    <style>
+        body{
+            font: normal 18px Arial,Sans-serif;
+            background-color: grey;
+            margin: auto;
+            padding: 5px 10px;
+        }
+        header{
+            background-color: rgb(178, 178, 178);
+            padding: 10px;
+        }
+        h1{
+            margin: auto;
+        }
+        nav > ul > li{
+            display: inline;
+            text-decoration: none;
+            color: rgb(255, 191, 0);
+            font-weight: 600;
+            margin: 5px 10px;
+        }
+        nav > ul > li:hover{
+            text-decoration: underline;
+        }
+        nav{
+            background-color: rgb(232, 232, 232);
+            padding: 10px 1px;
+            margin: 10px 0 0 0;
+            
+        }
+        nav > ul{
+            margin: 0;
+        }
+        main{
+            background-color: rgb(0, 0, 0);
+            color: aliceblue;
+            text-align: justify;
+            padding: 20px;
+            margin: 10px 0px;
+            border-radius: 10px 0;
+        }
+        article{
+            padding: 10px;
+            background-color: rgb(187, 187, 187);
+            color: black;
+        }
+        article > aside{
+            background-color: gray;
+            padding: 1px;
+        }
+        h2{
+            margin: auto;
+        }
+        footer{
+            background-color: rgb(201, 201, 201);
+            text-align: center;
+            padding: 10px;
+            margin: 0px;
+        }
+        div#bola{
+            margin: 250px auto;
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background-color: rebeccapurple;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Levy Araújo De Oliveira</h1>
+        <nav>
+            <ul>
+                <li><a href="#"></a>link</li>
+                <li><a href="#"></a>link</li>
+                <li><a href="#"></a>link</li>
+                <li><a href="#"></a>link</li>
+                <li><a href="#"></a>link</li>
+                <li><a href="#"></a>link</li>
+        
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="assuntos">
+            <h2>Nossa Casa e filhos estão chegando!!</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sint consequuntur temporibus iure nostrum inventore, doloribus cupiditate nemo veniam. Perferendis magnam deserunt incidunt fugit magni soluta et doloremque, consectetur cum beatae!d</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eligendi quaerat perferendis fugit obcaecati earum ipsa ullam magni fuga libero totam, debitis cupiditate! Commodi ipsam nihil cum ullam nemo veritatis hic?</p>
+        </section>
+        <section id="noticias">
+            <article> <!--TAG SEMÂNTICO ARTIGO-->
+                <h2>Notícias sobre o nosso casamento</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit sed dignissimos saepe vitae reiciendis optio neque officia non! Officiis, sapiente provident! Libero nemo saepe beatae reprehenderit temporibus cumque consectetur corrupti.</p>
+                <aside> <!--CONTEUDO PERIFÉRICO AO ARTIGO-->
+                    <p>Escrito por ***** Silva</p>
+                </aside>
+            </article>
+            <article>
+                <h2>Sobre nossos dois filhos</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero a nam perferendis voluptatum rerum quaerat illum iure porro ullam ea, minima repellendus libero, voluptate placeat, fuga odit totam animi laudantium.
+                </p>
+                 <aside> <!--CONTEUDO PERIFÉRICO AO ARTIGO-->
+                    <p>Escrito por ***** Araújo</p>
+                </aside>
+            </article>
+        </section>
+    </main>
+    <footer>
+        Desenvolvido por <em>&copy;LevyAraujo</em>
+    </footer>
+</body>
+</html>

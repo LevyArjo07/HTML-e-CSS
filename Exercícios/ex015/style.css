@@ -1,0 +1,14 @@
+@charset "UTF-8"; /*Permite que use acentuação.*/
+
+body{
+    background-color: lightblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    text-align: justify;
+}
+h1{
+   color: mediumblue; 
+}
+h2{
+    color: darkred;
+}
