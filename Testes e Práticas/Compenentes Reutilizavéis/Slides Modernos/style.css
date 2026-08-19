@@ -1,0 +1,108 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+  .container-slides{
+    padding: 10rem;
+    border: none;
+    display: flex;
+    gap: 12rem;
+    #prev-button, #next-button{
+            width: 5rem;
+            height: 5rem;
+            border: none;
+            margin-top: 5rem;
+            border-radius: 3rem;
+            background-color: blue;
+            cursor: pointer;
+            img{
+                width: 2rem;
+            }
+    }
+    #prev-button{
+        transform: rotate(180deg);
+    }
+    .container-div {
+        position: relative;
+        width: 13rem;
+        height: 13rem;
+        border: none;
+        img {
+            position: absolute;
+            width: 100%;
+            height: auto;
+            transition: transform 0.5s ease, left 0.5s ease, filter .5s ease, top .5s ease;
+        }
+
+        .image{
+            animation: fall 1s forwards;
+            filter: grayscale(100%);
+        }
+        .image.show{
+            animation: none;
+        }
+        .image.on{
+             filter: grayscale(0%);
+        }
+        .image.left {
+            left: 0rem; 
+            transform: translateY(-50%);
+
+            &.show {
+                left: -10rem;
+                transform: translateY(-0%) scale(1);
+                z-index: 5;
+            }
+            &.show.on{
+                transform: translateY(-0%) scale(1.2);
+                z-index: 10;
+            }
+        }
+
+        .image.centry {
+            z-index: 6;
+            transform: translateY(-50%);
+
+            &.show{
+                transform: translateY(-0%) scale(1);
+                z-index: 6;
+            }
+            &.show.on{
+                transform: translateY(-0%) scale(1.2);
+                z-index: 10;
+            }
+        }
+
+        .image.right {
+            left: 0rem; /*10rem;*/
+            transform: translateY(-50%);
+
+            &.show {
+                left: 10rem;
+                transform: translateY(-0%) scale(1);
+                z-index: 5;
+            }
+            &.show.on{
+                transform: translateY(-0%) scale(1.2);
+                z-index: 10;
+            }
+        }
+    }
+   }
+}
+
+@keyframes fall {
+    from{
+       transform: translateY(-300%)
+    }to {
+       transform: translateY(-0%);
+    }
+}
