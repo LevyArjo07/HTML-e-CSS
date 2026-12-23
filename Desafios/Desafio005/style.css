@@ -40,8 +40,20 @@ a{
 }
 section{
     padding: 10vh 30px 10vh;
-    line-height: 2em;
+    line-height: 3.5em;
     font-family: var(--fonte-Sriracha);
+    p{
+        padding-bottom: 2em;
+        font-size: 2.75vw;
+    }
+    &#img01{
+        background-image: url(pacote-d012/imagens/background001.jpg);
+        background-position: right center;
+    }
+    &#img02{
+        background-image: url(pacote-d012/imagens/background002.jpg);
+        background-attachment: fixed;
+    }
 }
 section.normal{
     background-color: white;
@@ -50,10 +62,13 @@ section.normal{
 section.imagem{
     background-color: rgb(105, 105, 105);
     color: white;
+    box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.515);
+    background-size: cover;
     p{
-        background-color: rgb(94, 94, 94);
+        background-color: rgba(94, 94, 94, 0.278);
         display: inline-block;
         padding: 1rem;
+        text-shadow: 1px 1px 0px black;
     }
 }
 footer{
